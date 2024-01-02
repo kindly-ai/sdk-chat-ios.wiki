@@ -29,7 +29,7 @@ KindlySDK.config.getAuthToken = { chatId, promise in
 }
 ```
 
-In this example, you set the `botKey` directly in the `start` method. Then, you assign a closure to the `KindlySDK.config.getAuthToken` property. Inside the closure, you can generate the JWT token and fulfill the promise with the token after a delay of 3 seconds. You can also reject the promise with an error if needed.
+In this example, you set the `botKey` directly in the `start` method. Then, you assign a closure to the `KindlySDK.config.getAuthToken` property. Inside the closure, you can generate the JWT token and fulfill the promise with the token. You can also reject the promise with an error if needed.
 
 Remember to replace `BOT_KEY` with your actual bot key.
 
