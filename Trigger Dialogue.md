@@ -1,11 +1,11 @@
-This displays the chat bot with a pre-defined dialogue.
+This displays the chat bot and triggers the dialogId provided
 
 ```swift
 KindlySDK.displayChat(languageCode: "en", triggerDialogueId: "trigger_dialogue_id")
 ```
 
-You can also trigger a dialogue while the chat bot is displayed using:
+You can also trigger a dialogue manually using (this will not display the Kindly UI):
 
 ```swift
-KindlySDK.triggerDialogue(id: "trigger_dialogue_id", displayChat: true)
+KindlySDK.triggerDialogue(id: "trigger_dialogue_id")
 ```
