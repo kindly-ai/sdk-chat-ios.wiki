@@ -1,10 +1,12 @@
-### To display the Kindly UI and triggers the dialogId provided
+### Triggers dialogue
+Display SDK UI and trigger the provided dialogueId automatically 
 
 ```swift
 KindlySDK.displayChat(languageCode: "en", triggerDialogueId: "trigger_dialogue_id")
 ```
 
-### You can also trigger a dialogue manually using (this will not display the Kindly UI):
+### Trigger dialogue manually
+You can also trigger a dialogue manually using (this will not display the SDK UI):
 
 ```swift
 KindlySDK.triggerDialogue(id: "trigger_dialogue_id")

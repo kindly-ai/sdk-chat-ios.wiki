@@ -1,4 +1,5 @@
-To use authentication with the Kindly SDK, you can initialize the SDK by adding an additional argument to the `start` method. Here's an example of how to set the `authTokenCallback` using the `start` method:
+### Setup
+To use authentication with the Kindly SDK, you can initialize the SDK by adding an argument to the `start` method. Here's an example of how to set the `authTokenCallback` using the `start` method:
 
 `KindlySDK.start(botKey: String, authTokenCallback: (_ chatId: String, _ promise: Promise<String>) -> (String))`
 
