@@ -1,5 +1,5 @@
-### To support Kindly notifications in handover
-First you have to provide Kindly with the Apple push notification token using:
+### Kindly notification support in handover
+First provide the SDK with the Apple push notification token using:
 
 ```Swift
 KindlySDK.setAPNSDeviceToken(_ deviceToken: Data)
@@ -9,7 +9,8 @@ KindlySDK.setAPNSDeviceToken(_ deviceToken: Data)
 KindlySDK.setAPNSDeviceToken(_ deviceToken: String)
 ```
 
-### And when a push notification is received you have to forward the notification to Kindly using:
+### When a push notification is received
+Forward the notification to SDK using
 
 ```Swift
 KindlySDK.notificationReceived(_ userInfo: [AnyHashable : Any])
