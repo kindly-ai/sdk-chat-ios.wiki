@@ -6,3 +6,4 @@
   * [Context](https://github.com/kindly-ai/sdk-chat-ios/wiki/Context)
   * [Trigger Dialogue](https://github.com/kindly-ai/sdk-chat-ios/wiki/Trigger-Dialogue)
   * [Notification Support](https://github.com/kindly-ai/sdk-chat-ios/wiki/Notification-Support)
+  * [Config](https://github.com/kindly-ai/sdk-chat-ios/wiki/Config)
