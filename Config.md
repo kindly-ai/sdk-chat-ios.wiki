@@ -9,12 +9,12 @@ KindlySDK.enableCrashReporting = true
 Allow form attachments from camera
 
 ```swift
-KindlySDK.config.form.allowCameraAccess = true
+KindlySDK.config.allowCameraAccess = true
 ```
 
 Allow form attachments from photo library
 
 ```swift
-KindlySDK.config.form.allowPhotoLibraryAccess = true
+KindlySDK.config.allowPhotoLibraryAccess = true
 ```
 
