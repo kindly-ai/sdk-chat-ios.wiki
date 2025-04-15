@@ -1,4 +1,5 @@
 * Content
+  * [Initialization](https://github.com/kindly-ai/sdk-chat-ios/wiki/Initialization)
   * [Launch Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/Launch-Chat)
   * [Close Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/Close-Chat)
   * [End Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/End-Chat)

@@ -34,3 +34,13 @@ In this example, you set the `botKey` directly in the `start` method. Then, you 
 
 Remember to replace `BOT_KEY` with your actual bot key.
 
+### Manually Save Authentication Token
+
+If you need to manually save an authentication token (for example, if you retrieve it from another source):
+
+```swift
+let success = KindlySDK.saveAuthToken("YOUR_JWT_TOKEN")
+```
+
+The method returns a boolean indicating whether the token was successfully saved to the keychain.
+
