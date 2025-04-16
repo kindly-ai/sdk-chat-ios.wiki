@@ -18,7 +18,8 @@ let darkTheme = CustomTheme(
     buttonBackground: UIColor.blue,
     buttonText: UIColor.white, 
     userMessageBackground: UIColor.systemBlue,
-    userMessageText: UIColor.white
+    userMessageText: UIColor.white,
+    chatLogElements: UIColor.lightGray
     // Add other color properties as needed
 )
 
@@ -38,14 +39,19 @@ KindlyChatClient.setCustomTheme(
     buttonBackground: UIColor.blue,
     buttonText: UIColor.white,
     userMessageBackground: UIColor.blue,
-    userMessageText: UIColor.white
+    userMessageText: UIColor.white,
+    chatLogElements: UIColor.gray
     // Only specify the colors you want to customize
 )
 ```
 
 ## Available Theme Properties
 
-The following properties can be customized:
+The theme properties are divided into two categories:
+
+### API-defined Colors (from Kindly settings)
+
+These colors are defined in the Kindly settings (app.kindly.ai) and are fetched with your bot configuration:
 
 | Property | Description |
 |----------|-------------|
@@ -54,16 +60,25 @@ The following properties can be customized:
 | `botMessageText` | Text color for bot messages |
 | `buttonBackground` | Background color for buttons |
 | `buttonOutline` | Outline color for buttons |
-| `buttonSelectedBackground` | Background color for selected buttons |
 | `buttonText` | Text color for buttons |
-| `defaultShadow` | Default shadow color |
+| `chatLogElements` | Color for chat log elements like timestamps |
+| `navBarBackground` | Background color for the navigation bar (maps to header_background in API) |
+| `navBarText` | Text color for the navigation bar (maps to header_text in API) |
 | `inputBackground` | Background color for the input field |
-| `inputCursor` | Color for the input cursor |
 | `inputText` | Text color for the input field |
-| `navBarBackground` | Background color for the navigation bar |
-| `navBarText` | Text color for the navigation bar |
 | `userMessageBackground` | Background color for user message bubbles |
 | `userMessageText` | Text color for user messages |
+
+### Manually Added Colors
+
+These colors are not defined in the Kindly settings but are used by the SDK for additional UI elements:
+
+| Property | Description |
+|----------|-------------|
+| `buttonSelectedBackground` | Background color for selected buttons |
+| `defaultShadow` | Default shadow color |
+| `inputCursor` | Color for the input cursor |
+| `maintenanceHeaderBackground` | Background color for maintenance alerts |
 
 ## Theme Priority
 
