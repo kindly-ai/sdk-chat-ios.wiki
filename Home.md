@@ -2,6 +2,7 @@
 * [Launch Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/Launch-Chat)
 * [Close Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/Close-Chat)
 * [End Chat](https://github.com/kindly-ai/sdk-chat-ios/wiki/End-Chat)
+* [Events](https://github.com/kindly-ai/sdk-chat-ios/wiki/Events)
 * [Authentication](https://github.com/kindly-ai/sdk-chat-ios/wiki/Using-Authentication)
 * [Context](https://github.com/kindly-ai/sdk-chat-ios/wiki/Context)
 * [Trigger Dialogue](https://github.com/kindly-ai/sdk-chat-ios/wiki/Trigger-Dialogue)
