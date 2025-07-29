@@ -10,7 +10,6 @@ The SDK emits the following event types:
 - **`kindly:message`** - New messages (sent/received)
 - **`kindly:buttonclick`** - Button interactions
 - **`kindly:ui`** - UI actions (open, close, end chat, etc.)
-- **`kindly:globalicon`** - Global icon actions
 - **`kindly:state`** - State changes (connection, display status)
 
 ## Basic Usage
@@ -46,8 +45,9 @@ class MyEventHandler {
                 case .state(let state):
                     print("State changed - Connected: \(state.isConnected)")
                     
-                case .globalIcon(let action):
-                    print("Global icon action: \(action.type)")
+                case .globalIcon:
+                    // Note: globalIcon events are not currently implemented in mobile SDKs
+                    break
                 }
             }
             .store(in: &cancellables)
