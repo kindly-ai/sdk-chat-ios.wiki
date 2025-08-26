@@ -2,7 +2,7 @@
 Display SDK UI and trigger the provided dialogueId automatically 
 
 ```swift
-KindlySDK.displayChat(languageCode: "en", triggerDialogueId: "trigger_dialogue_id")
+KindlySDK.displayChat(triggerDialogueId: "trigger_dialogue_id")
 ```
 
 ### Trigger dialogue manually
