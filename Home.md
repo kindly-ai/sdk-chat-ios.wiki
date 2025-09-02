@@ -41,3 +41,7 @@
 * [Config](https://github.com/kindly-ai/sdk-chat-ios/wiki/Config)
   
   Configure SDK settings including crash reporting, logging, and permissions
+
+* [WebView Behavior](https://github.com/kindly-ai/sdk-chat-ios/wiki/WebView-Behavior)
+  
+  Use web-based chat interface in a WebView for cross-platform consistency
