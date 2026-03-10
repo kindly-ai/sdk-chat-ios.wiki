@@ -45,3 +45,11 @@
 * [Config](https://github.com/kindly-ai/sdk-chat-ios/wiki/Config)
   
   Configure SDK settings including crash reporting, logging, and permissions
+
+* [URL Schemes](https://github.com/kindly-ai/sdk-chat-ios/wiki/URL-Schemes)
+  
+  Handle deep links to open the chat and trigger dialogues via custom URL schemes
+
+* [Link Interception](https://github.com/kindly-ai/sdk-chat-ios/wiki/Link-Interception)
+  
+  Intercept and customize link handling for links clicked within the SDK
